@@ -1,0 +1,7 @@
+{
+  "nome": "Tribo Caixa de Ferramentas",
+  "versao": "2024.10.22",
+  "categoria": "Desenvolvimento",
+  "descricao": "Caixa de ferramentas offline com 80+ utilitários em Português: Base64, Hash, JWT, JSON/YAML, Regex, Cron, QR Code, UUID, Rede e Conversores (IT-Tools).",
+  "licenca": "GPL-3.0"
+}

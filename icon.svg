@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" fill="none">
+  <defs>
+    <linearGradient id="it-bg" x1="0" y1="0" x2="128" y2="128" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#1e293b"/>
+    </linearGradient>
+    <linearGradient id="it-box" x1="20" y1="42" x2="108" y2="104" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#10b981"/>
+      <stop offset="100%" stop-color="#059669"/>
+    </linearGradient>
+  </defs>
+  <rect x="4" y="4" width="120" height="120" rx="26" fill="url(#it-bg)" stroke="#334155" stroke-width="2"/>
+  <!-- Alça da caixa de ferramentas -->
+  <path d="M46 44V34a6 6 0 0 1 6-6h24a6 6 0 0 1 6 6v10" stroke="#6ee7b7" stroke-width="6" stroke-linecap="round"/>
+  <!-- Corpo da caixa -->
+  <rect x="18" y="44" width="92" height="58" rx="12" fill="url(#it-box)"/>
+  <!-- Divisória e fecho -->
+  <line x1="18" y1="68" x2="110" y2="68" stroke="#064e3b" stroke-width="4"/>
+  <rect x="55" y="60" width="18" height="16" rx="4" fill="#f8fafc" stroke="#064e3b" stroke-width="3"/>
+</svg>
